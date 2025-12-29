@@ -11,9 +11,8 @@
       opam-nix,
       nixpkgs,
     }@inputs:
-    # Don't forget to put the package name instead of `throw':
     let
-      package = throw "Put the package name here!";
+      package = "compiler";
     in
     flake-utils.lib.eachDefaultSystem (
       system:

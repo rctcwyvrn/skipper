@@ -1,4 +1,4 @@
 (executable
  (public_name compiler)
  (name main)
- (libraries compiler))
+ (libraries core base))
