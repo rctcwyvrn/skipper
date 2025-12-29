@@ -1,0 +1,8 @@
+load 42
+w
+to 1
+load 43
+w
+to 2
+p
+if-zero-pull-else 0 1
